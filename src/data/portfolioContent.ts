@@ -42,7 +42,7 @@ export interface CourseItem {
 }
 
 export interface ProjectCapability {
-  id: 'web-app' | 'audio-pictograms' | 'whatsapp-bot' | 'community-reports';
+  id: 'community-reporting' | 'accessibility' | 'whatsapp-bot' | 'community-reports';
   index: string;
   label: string;
   headline: string;
@@ -163,7 +163,7 @@ export const HOME_CONTENT = {
     'A Computer Science student from Sarasota, Florida discovering what happens when engineering starts with humility, cross-cultural listening, and community trust.',
   bioParagraphs: [
     "I joined the University of Florida's International Scholars Program because I wanted my technical education to stretch beyond algorithms and lecture halls into the real communities software touches.",
-    "Traveling to São Paulo and Recanto dos Humildes in December 2026 changed how I build—and who I build for. If you're a fellow Gator wondering whether study abroad belongs in a STEM degree, take the leap. Stepping into an unfamiliar world is the surest way to grow as both an engineer and a neighbor.",
+    "Traveling to São Paulo and Rio de Janeiro December 2026 changed how I build applications. If you're a fellow Gator wondering whether study abroad belongs in a STEM degree, take the leap, stepping into an unfamiliar world is the surest way to grow as both an engineer and a Gator.",
   ],
   heroPhoto: {
     // TODO: You may swap this for any photo placed in public/media/
@@ -178,13 +178,22 @@ export const HOME_CONTENT = {
     title: 'UF in Brazil & OndaClara',
     tagline: '“Sua voz, Sua comunidade.”',
     summary:
-      'Alongside residents of Recanto dos Humildes, Agência Queixadas, Dr. Sanethia Thomas, and Team Crocodilo Hous, I helped design and build OndaClara—an independent, zero-login multilingual water reporting and advocacy platform crafted for universal accessibility.',
+      'Alongside residents of Recanto dos Humildes, Agência Queixadas, Dr. Sanethia Thomas, and Team Crocodilo Hous, I helped design and build OndaClara, an independent, multilingual water reporting and advocacy platform crafted for universal accessibility and with a focus on community driven change.',
     image: '/media/rio-hillside-golden-hour.jpg',
     imageAlt: 'Golden hour sunlight across hillside Brazilian neighborhoods with Corcovado in the distance',
     pillars: [
-      { label: 'Zero-Login Web App', detail: 'Instant multilingual reporting with zero account walls' },
-      { label: 'Audio Pictograms', detail: 'Spoken visual guidance built for every literacy level' },
-      { label: 'Anonymous WhatsApp Bot', detail: 'Meeting neighbors inside the app they already use daily' },
+      {
+        label: 'Community-Driven Reporting',
+        detail: 'Empowering residents to document water issues and fuel collective neighborhood advocacy',
+      },
+      {
+        label: 'Built With Accessibility in Mind',
+        detail: 'Clear, multilingual, mobile-first design usable by neighbors of every age and background',
+      },
+      {
+        label: 'WhatsApp Bot',
+        detail: 'Meeting neighbors inside the everyday messaging app they already use daily',
+      },
     ],
     liveUrl: 'https://ondaclara-water.cloud.run',
   },
@@ -375,42 +384,42 @@ export const EXPERIENCES_CONTENT = {
       narrative: [
         "In December 2026, I traveled to São Paulo and the periphery community of Recanto dos Humildes with the University of Florida's 'Developing Innovative Housing Solutions with AI' program, led by Dr. Sanethia Thomas in partnership with the UF International Center and campus b. Rather than arriving with a pre-packaged software pitch, our cohort began by listening—walking the neighborhood, meeting residents, and learning from grassroots leaders at Agência Queixadas.",
         "Through those conversations, one recurring reality stood out clearly: reliable water access and transparent reporting channels directly shape housing dignity and everyday community health. Yet formal reporting systems are frequently buried behind complicated portals, account walls, or dense bureaucratic forms that exclude older residents or neighbors with limited literacy or uneven connectivity.",
-        "Working alongside my teammates on Team Crocodilo Hous—Zion, Bia, Lucas, and Isabella—we channeled those insights into OndaClara ('Sua voz, Sua comunidade.'). Every engineering decision was measured against lived neighborhood constraints: zero logins to remove friction and protect anonymity, multilingual support with audio-guided pictograms for low-literacy accessibility, an anonymous WhatsApp intake bot meeting residents in the messaging app they already open every day, and structured Community Reports that help neighbors advocate with collective evidence.",
+        "Working alongside my teammates on Team Crocodilo Hous—Zion, Bia, Lucas, and Isabella—we channeled those insights into OndaClara ('Sua voz, Sua comunidade.'). Every engineering decision was shaped around community-driven reporting and universal accessibility: straightforward multilingual reporting built for everyday phones, inclusive design choices that welcome residents of every age and background, a WhatsApp Bot meeting neighbors in the messaging app they already open daily, and structured Community Reports that help the neighborhood advocate with collective evidence.",
       ],
       projectSpotlight: {
         name: 'OndaClara',
         tagline: '“Sua voz, Sua comunidade.”',
         badge: 'Featured Project Spotlight',
         summary:
-          'An independent, zero-login multilingual water reporting and community advocacy platform built with and for residents of Recanto dos Humildes—combining accessible web reporting, audio pictograms, WhatsApp intake, and aggregated community insights.',
+          'An independent, multilingual water reporting and advocacy platform crafted for universal accessibility and with a focus on community driven change—combining community-driven web reporting, inclusive design, a WhatsApp Bot, and neighborhood-level insights.',
         liveUrl: 'https://ondaclara-water.cloud.run',
         repoUrl: 'https://github.com/ryannew02/voicebox-complaints',
         capabilities: [
           {
-            id: 'web-app',
+            id: 'community-reporting',
             index: '01',
-            label: 'Zero-Login Web App',
-            headline: 'Frictionless Multilingual Reporting',
+            label: 'Community-Driven Reporting',
+            headline: 'Turning Resident Voices Into Collective Action',
             description:
-              'Residents can report water outages, pressure drops, or quality concerns in under thirty seconds without creating an account or exposing personal data.',
-            impactNote: 'Mobile-first architecture engineered for low-bandwidth devices and immediate trust.',
+              'Residents can quickly document water outages, pressure drops, or quality concerns in their own language, building a shared record owned by and serving the neighborhood.',
+            impactNote: 'Built from direct conversations with Recanto dos Humildes residents and Agência Queixadas.',
           },
           {
-            id: 'audio-pictograms',
+            id: 'accessibility',
             index: '02',
-            label: 'Audio Pictograms',
-            headline: 'Low-Literacy & Audio-Guided Access',
+            label: 'Built With Accessibility in Mind',
+            headline: 'Inclusive, Multilingual, Low-Friction Design',
             description:
-              'Clear visual pictograms paired with spoken audio prompts allow residents of every age and literacy level to submit accurate reports independently.',
-            impactNote: 'Centers universal human dignity over text-heavy bureaucratic portals.',
+              'Clear visual hierarchy, plain-language prompts, multilingual support, and lightweight mobile layouts ensure neighbors of every age, ability, and connectivity level can participate.',
+            impactNote: 'Centers universal usability and human dignity over complicated bureaucratic portals.',
           },
           {
             id: 'whatsapp-bot',
             index: '03',
-            label: 'WhatsApp Intake Bot',
-            headline: 'Anonymous Reporting Inside Everyday Chat',
+            label: 'WhatsApp Bot',
+            headline: 'Reporting Inside Everyday Chat',
             description:
-              'An anonymous WhatsApp workflow lets neighbors submit issues directly inside everyday chat—no extra app install or onboarding curve required.',
+              'A dedicated WhatsApp Bot lets neighbors submit water issues directly inside everyday chat—no extra app install or complicated onboarding required.',
             impactNote: 'Meets residents inside Brazil’s most trusted daily communication channel.',
           },
           {
@@ -496,7 +505,7 @@ export const SKILLS_CONTENT = {
       title: 'Adaptability',
       contextTag: 'São Paulo · Design Pivot',
       reflection:
-        'Working across languages, unfamiliar transit systems, and evolving fieldwork schedules in São Paulo taught me to stay composed when plans shift. When community feedback in Recanto dos Humildes revealed that a standard web form would leave neighbors behind, our team pivoted cleanly toward zero-login access, spoken audio pictograms, and WhatsApp intake.',
+        'Working across languages, unfamiliar transit systems, and evolving fieldwork schedules in São Paulo taught me to stay composed when plans shift. When community feedback in Recanto dos Humildes revealed that a standard web form would leave neighbors behind, our team pivoted cleanly toward community-driven reporting, accessibility-first design, and a WhatsApp Bot.',
       pullQuote:
         'Adaptability isn’t compromising your standards—it’s listening closely enough to let reality improve your design.',
     },
@@ -536,7 +545,7 @@ export const SKILLS_CONTENT = {
       title: 'Human-Centered & Ethical AI Engineering',
       contextTag: 'Team Crocodilo Hous · OndaClara',
       reflection:
-        'Developing OndaClara alongside Dr. Sanethia Thomas and Team Crocodilo Hous grounded my Computer Science education in ethics and inclusion. Responsible AI and software engineering demand asking who might be excluded by a login wall, how anonymity protects vulnerable voices, and how accessibility features turn good intentions into dignified tools.',
+        'Developing OndaClara alongside Dr. Sanethia Thomas and Team Crocodilo Hous grounded my Computer Science education in ethics and inclusion. Responsible AI and software engineering demand asking who might be excluded by complicated interfaces, how community-driven reporting empowers neighborhood voices, and how accessibility features turn good intentions into dignified tools.',
       pullQuote:
         'The hardest engineering questions aren’t about what a model can generate—they’re about who the system serves and who it protects.',
     },
@@ -568,8 +577,8 @@ export const AFTERMATH_CONTENT = {
       numeral: '§ II',
       heading: 'From listening to responsible engineering',
       paragraphs: [
-        'Building OndaClara with Zion, Bia, Lucas, and Isabella on Team Crocodilo Hous taught me that the highest compliment a piece of software can receive is that someone feels respected when they use it. Choosing zero-login access, integrating spoken audio pictograms for low-literacy accessibility, and meeting neighbors inside WhatsApp were not secondary polish items—they were the core engineering work.',
-        'Moving forward in my technical coursework and internships, I want to keep testing AI and web systems against those same ethical questions: Does this lower barriers or raise them? Does it protect privacy by default? Were the people most affected invited into the design process early enough to change its direction?',
+        'Building OndaClara with Zion, Bia, Lucas, and Isabella on Team Crocodilo Hous taught me that the highest compliment a piece of software can receive is that someone feels respected when they use it. Designing for community-driven reporting, building with universal accessibility in mind, and meeting neighbors inside WhatsApp were not secondary polish items—they were the core engineering work.',
+        'Moving forward in my technical coursework and internships, I want to keep testing AI and web systems against those same ethical questions: Does this lower barriers or raise them? Does it respect every resident by default? Were the people most affected invited into the design process early enough to change its direction?',
       ],
     },
     {
