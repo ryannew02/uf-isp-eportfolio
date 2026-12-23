@@ -113,7 +113,7 @@ export function HomePage() {
               loading="lazy"
             />
             <div className="spread-photo-bar">
-              <span>Recanto dos Humildes · São Paulo</span>
+              <span>{featuredBrazilSpread.photoLocation}</span>
               <span>Dec 2026</span>
             </div>
           </div>

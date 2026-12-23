@@ -180,7 +180,8 @@ export const HOME_CONTENT = {
     summary:
       'Alongside residents of Recanto dos Humildes, Agência Queixadas, Dr. Sanethia Thomas, and Team Crocodilo Hous, I helped design and build OndaClara, an independent, multilingual water reporting and advocacy platform crafted for universal accessibility and with a focus on community driven change.',
     image: '/media/rio-hillside-golden-hour.jpg',
-    imageAlt: 'Golden hour sunlight across hillside Brazilian neighborhoods with Corcovado in the distance',
+    imageAlt: 'Golden hour sunlight across hillside neighborhoods in Rio de Janeiro with Corcovado in the distance',
+    photoLocation: 'Rio de Janeiro · Brazil',
     pillars: [
       {
         label: 'Community-Driven Reporting',
@@ -274,10 +275,10 @@ export const ABOUT_CONTENT = {
   firstGlobalExperience: {
     eyebrow: 'Turning Point',
     title: 'My First Global Experience',
-    location: 'São Paulo & Recanto dos Humildes, Brazil · Dec 2026',
+    location: 'Rio de Janeiro, Brazil · Dec 2026',
     image: '/media/rio-hillside-golden-hour.jpg',
-    alt: 'Warm golden light across hillside Brazilian homes and lush green slopes at sunset',
-    caption: 'Late-afternoon light over Brazil—where classroom theory met lived community resilience.',
+    alt: 'Warm golden light across hillside neighborhoods in Rio de Janeiro with Corcovado in the distance',
+    caption: 'Late-afternoon light over Rio de Janeiro—part of our UF in Brazil journey.',
     pullQuote:
       "The goal stopped being 'build an impressive AI demo' and became 'build something a neighbor can actually use in thirty seconds, in their own language, without barriers.'",
     paragraphs: [
@@ -334,9 +335,9 @@ export const ABOUT_CONTENT = {
         figure: 'FIG. 04',
         type: 'image',
         src: '/media/rio-hillside-golden-hour.jpg',
-        alt: 'Golden hour panoramic view of hillside Brazilian neighborhoods with Corcovado silhouetted in the distance',
+        alt: 'Golden hour panoramic view of hillside neighborhoods in Rio de Janeiro with Corcovado silhouetted in the distance',
         caption:
-          'Golden hour across hillside communities—a vivid reminder of architectural ingenuity, resilience, and neighborhood pride.',
+          'Golden hour across hillside communities in Rio de Janeiro—a vivid reminder of architectural ingenuity, resilience, and neighborhood pride.',
         location: 'Rio de Janeiro · Brazil',
         date: 'December 2026',
         orientation: 'landscape',
@@ -364,9 +365,9 @@ export const EXPERIENCES_CONTENT = {
       heroCaption:
         'Our University of Florida cohort during UF in Brazil: Developing Innovative Housing Solutions with AI (Dec 2026).',
       secondaryImage: '/media/rio-hillside-golden-hour.jpg',
-      secondaryAlt: 'Hillside Brazilian homes glowing in warm golden hour sunlight',
+      secondaryAlt: 'Hillside neighborhoods in Rio de Janeiro glowing in warm golden hour sunlight',
       secondaryCaption:
-        'Brazilian hillside landscapes that grounded our fieldwork conversations on housing equity and community-led infrastructure.',
+        'Golden hour over hillside neighborhoods in Rio de Janeiro, Brazil—part of our broader UF in Brazil reflections on housing equity and community-led infrastructure.',
       partnersAndMentors: [
         {
           label: 'Community Partners',
