@@ -268,9 +268,9 @@ export const ABOUT_CONTENT = {
     caption: 'Looking up at Corcovado — perspective gained during UF in Brazil, Dec 2026',
   },
   storyParagraphs: [
-    "Growing up in Sarasota, Florida, I was drawn early to how systems work—taking apart ideas, writing code, and figuring out how digital tools can remove friction from people's daily lives. Arriving at the University of Florida to study Computer Science surrounded me with ambitious builders, yet I quickly realized that technical skill alone never tells you which problems truly matter.",
-    "The International Scholars Program offered the bridge I was searching for: pairing engineering rigor with intercultural dialogue, global fieldwork, and honest self-reflection. Rather than treating study abroad as a detour from Computer Science, ISP showed me how international immersion sharpens it.",
-    "Traveling to Brazil in December 2026 reshaped every assumption I carried about innovation. Listening to residents, local organizers, and Brazilian teammates taught me that meaningful technology doesn't arrive with all the answers—it begins with humility, trust, and designing alongside the communities who know their needs best.",
+    "Growing up in Sarasota, Florida, I was drawn early to how devices work systems with my dad at a young age. Arriving at the University of Florida to study Computer Science surrounded me with ambitious builders, yet I quickly realized that technical skills alone never tell you which problems truly matter.",
+    "The International Scholars Program offered the bridge I was searching for. This program paired engineering rigor with intercultural dialogue, real fieldwork, and honest culture engagement. Rather than treating study abroad as a detour from Computer Science, UF in Brazil showed me how international immersion sharpens it and drives dedication towards UX.",
+    "Traveling to Brazil in December 2026 reshaped many assumptions I carried about innovation. Listening to residents, local organizers, and Brazilian teammates taught me that meaningful technology doesn't arrive with all the answers, it begins with humility and designing alongside the communities who know their needs best.",
   ],
   firstGlobalExperience: {
     eyebrow: 'Turning Point',
