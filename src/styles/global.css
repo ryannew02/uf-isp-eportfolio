@@ -895,14 +895,32 @@ a {
 }
 
 .favorite-quote-text {
-  margin: 22px 0 24px;
+  margin: 22px 0 18px;
   font-family: var(--font-serif);
   font-style: italic;
-  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-size: clamp(1.45rem, 2.8vw, 2.1rem);
   font-weight: 400;
-  line-height: 1.38;
+  line-height: 1.4;
   color: var(--accent-navy);
-  max-width: 30ch;
+  max-width: 34ch;
+}
+
+.quote-translation-box {
+  margin: 0 0 24px;
+  padding: 14px 20px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid var(--rule-hairline);
+  max-width: 58ch;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.quote-translation-text {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.66;
+  color: var(--ink-primary);
 }
 
 .favorite-quote-attr {
@@ -967,12 +985,22 @@ a {
 }
 
 .fieldwork-quote-body {
-  margin: 8px 0 10px;
+  margin: 8px 0 12px;
   font-family: var(--font-serif);
   font-style: italic;
   font-size: 1.08rem;
   line-height: 1.62;
   color: var(--accent-navy);
+}
+
+.fieldwork-quote-translation {
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  background: var(--bg-paper);
+  border-left: 2px solid var(--rule-strong);
+  font-size: 0.9rem;
+  line-height: 1.62;
+  color: var(--ink-muted);
 }
 
 /* Home Editorial Table of Contents / Highlights */

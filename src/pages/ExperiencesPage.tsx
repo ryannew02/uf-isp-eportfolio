@@ -105,7 +105,13 @@ export function ExperiencesPage() {
                           <span className="mono-label" style={{ color: 'var(--accent-orange)' }}>
                             {q.topic}
                           </span>
-                          <blockquote className="fieldwork-quote-body">“{q.text}”</blockquote>
+                          <blockquote className="fieldwork-quote-body" lang="pt-BR">
+                            “{q.textPt}”
+                          </blockquote>
+                          <div className="fieldwork-quote-translation">
+                            <span className="mono-label">English Translation: </span>
+                            <span>“{q.textEn}”</span>
+                          </div>
                           <figcaption className="mono-label">{q.speaker}</figcaption>
                         </figure>
                       ))}

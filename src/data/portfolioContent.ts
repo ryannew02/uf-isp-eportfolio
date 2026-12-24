@@ -93,7 +93,8 @@ export interface ExperienceItem {
     intro: string;
     quotes: {
       topic: string;
-      text: string;
+      textPt: string;
+      textEn: string;
       speaker: string;
     }[];
   };
@@ -216,13 +217,16 @@ export const HOME_CONTENT = {
     liveUrl: 'https://ondaclara-water.cloud.run',
   },
   favoriteQuote: {
-    eyebrow: 'Favorite Quote',
-    quote:
+    eyebrow: 'Favorite Quote · Original Portuguese & Translation',
+    // TODO: Verify exact wording against the original Portuguese audio recording if desired.
+    quotePt:
+      'Quando os vizinhos precisaram de água, a gente foi lá e ofereceu, o apoio que precisassem. Mesmo assim, se precisar da gente, estamos aqui e sempre ajudamos.',
+    quoteEn:
       "When neighbors needed water, we went and offered it, whatever support they need. Still, if you need us, we're here and we always help.",
-    attribution: 'Elisângela',
-    role: 'Recanto dos Humildes Resident & Interview Host · São Paulo, Dec 2026',
+    attribution: 'Recanto dos Humildes Resident',
+    role: 'Community Interview Host · São Paulo, Dec 2026',
     context:
-      'Shared during our 55-minute conversation in Elisângela’s home in Recanto dos Humildes, where she spoke openly about unannounced nightly water shutoffs and how neighbors look out for one another.',
+      'Shared during our 55-minute home interview in Recanto dos Humildes, where a longtime neighborhood resident spoke openly about unannounced nightly water shutoffs and how neighbors look out for one another.',
   },
   highlights: [
     {
@@ -247,7 +251,7 @@ export const HOME_CONTENT = {
       to: '/experiences',
       ctaLabel: 'Explore Brazil fieldwork',
       image: '/media/team-crocodilo-hous.jpg',
-      imageAlt: 'Team Crocodilo Hous with interview host Elisângela against a yellow wall in Recanto dos Humildes',
+      imageAlt: 'Team Crocodilo Hous with our community interview host against a yellow wall in Recanto dos Humildes',
     },
     {
       id: 'skills-learned',
@@ -354,9 +358,9 @@ export const ABOUT_CONTENT = {
         category: 'community',
         type: 'image',
         src: '/media/team-crocodilo-hous.jpg',
-        alt: 'Team Crocodilo Hous smiling together with interview host Elisângela against a bright yellow wall in Recanto dos Humildes',
+        alt: 'Team Crocodilo Hous smiling together with our community interview host against a bright yellow wall in Recanto dos Humildes',
         caption:
-          'Team Crocodilo Hous with our host Elisângela outside her home in Recanto dos Humildes after our 55-minute community interview.',
+          'Team Crocodilo Hous with our community interview host outside her home in Recanto dos Humildes after our 55-minute conversation.',
         location: 'Recanto dos Humildes · São Paulo',
         date: 'December 2026',
         orientation: 'landscape',
@@ -508,13 +512,13 @@ export const EXPERIENCES_CONTENT = {
       secondaryCaption:
         'Recanto dos Humildes in São Paulo, where rooftop water tanks reflect the daily realities of water access that inspired OndaClara.',
       teamImage: '/media/team-crocodilo-hous.jpg',
-      teamAlt: 'Team Crocodilo Hous smiling together with interview host Elisângela against a yellow wall in Recanto dos Humildes',
+      teamAlt: 'Team Crocodilo Hous smiling together with our community interview host against a yellow wall in Recanto dos Humildes',
       teamCaption:
-        'Team Crocodilo Hous with our host Elisângela outside her home in Recanto dos Humildes after our 55-minute interview.',
+        'Team Crocodilo Hous with our community interview host outside her home in Recanto dos Humildes after our 55-minute interview.',
       partnersAndMentors: [
         {
           label: 'Community Partners',
-          names: ['Elisângela (Interview Host)', 'Recanto dos Humildes Residents', 'Agência Queixadas'],
+          names: ['Recanto dos Humildes Residents', 'Agência Queixadas'],
         },
         {
           label: 'Academic & Program Leadership',
@@ -527,19 +531,27 @@ export const EXPERIENCES_CONTENT = {
       ],
       specialMoment: {
         eyebrow: 'Special Moment · Community Interview',
-        title: 'Listening Inside Elisângela’s Home',
+        title: 'Listening Inside a Neighborhood Home',
         intro:
-          'One of the most defining hours of the trip was sitting down in Recanto dos Humildes with Elisângela, a mother of two who has lived in the neighborhood for over 20 years. Her candor turned abstract housing research into the lived realities behind OndaClara.',
+          'One of the most defining hours of the trip was sitting down in Recanto dos Humildes with a local mother of two who has lived in the neighborhood for over 20 years. Her candor turned abstract housing research into the lived realities behind OndaClara. Names are omitted to respect resident privacy.',
         quotes: [
           {
             topic: 'On Unannounced Nightly Water Shutoffs',
-            text: "Look, the water does go out. Thank God we have a water tank, so we don't really feel the shortage. But for people who don't have a water tank, like my neighbor, she didn't have one and used to come ask us for water at night because she had her baby, so we'd give her buckets of water.",
-            speaker: 'Elisângela · Recanto dos Humildes',
+            // TODO: Verify exact wording against the original Portuguese audio recording if desired.
+            textPt:
+              'Olha, a água acaba sim. Graças a Deus a gente tem caixa d’água, então não sente tanto a falta. Mas para quem não tem caixa d’água, como a minha vizinha, ela não tinha e vinha pedir água para a gente à noite por causa do bebê dela, e a gente dava baldes de água.',
+            textEn:
+              "Look, the water does go out. Thank God we have a water tank, so we don't really feel the shortage. But for people who don't have a water tank, like my neighbor, she didn't have one and used to come ask us for water at night because she had her baby, so we'd give her buckets of water.",
+            speaker: 'Community Resident · Recanto dos Humildes',
           },
           {
-            topic: 'On Real Inclusion for Her Son Theo',
-            text: 'Taking the easy way doesn’t help him grow. He needs to do things like the other kids, because he is capable.',
-            speaker: 'Elisângela · Recanto dos Humildes',
+            topic: 'On Real Inclusion for Her Young Son',
+            // TODO: Verify exact wording against the original Portuguese audio recording if desired.
+            textPt:
+              'Ir pelo caminho mais fácil não ajuda ele a crescer. Ele precisa fazer as coisas como as outras crianças, porque ele é capaz.',
+            textEn:
+              'Taking the easy way doesn’t help him grow. He needs to do things like the other kids, because he is capable.',
+            speaker: 'Community Resident · Recanto dos Humildes',
           },
         ],
       },

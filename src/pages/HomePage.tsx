@@ -125,9 +125,15 @@ export function HomePage() {
           <span id="favorite-quote-heading" className="eyebrow">
             {HOME_CONTENT.favoriteQuote.eyebrow}
           </span>
-          <blockquote className="favorite-quote-text">
-            “{HOME_CONTENT.favoriteQuote.quote}”
+          <blockquote className="favorite-quote-text" lang="pt-BR">
+            “{HOME_CONTENT.favoriteQuote.quotePt}”
           </blockquote>
+          <div className="quote-translation-box">
+            <span className="mono-label" style={{ color: 'var(--accent-orange)' }}>
+              English Translation
+            </span>
+            <p className="quote-translation-text">“{HOME_CONTENT.favoriteQuote.quoteEn}”</p>
+          </div>
           <div className="favorite-quote-attr">
             <span className="favorite-quote-author">{HOME_CONTENT.favoriteQuote.attribution}</span>
             <span className="mono-label">{HOME_CONTENT.favoriteQuote.role}</span>
