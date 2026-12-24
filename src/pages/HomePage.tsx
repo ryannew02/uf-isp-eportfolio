@@ -120,6 +120,22 @@ export function HomePage() {
         </div>
       </section>
 
+      <section className="favorite-quote-band" aria-labelledby="favorite-quote-heading">
+        <div className="container-reading favorite-quote-inner" data-reveal="">
+          <span id="favorite-quote-heading" className="eyebrow">
+            {HOME_CONTENT.favoriteQuote.eyebrow}
+          </span>
+          <blockquote className="favorite-quote-text">
+            “{HOME_CONTENT.favoriteQuote.quote}”
+          </blockquote>
+          <div className="favorite-quote-attr">
+            <span className="favorite-quote-author">{HOME_CONTENT.favoriteQuote.attribution}</span>
+            <span className="mono-label">{HOME_CONTENT.favoriteQuote.role}</span>
+          </div>
+          <p className="favorite-quote-context">{HOME_CONTENT.favoriteQuote.context}</p>
+        </div>
+      </section>
+
       <section className="home-index-section" aria-labelledby="chapters-heading">
         <div className="container">
           <div className="section-heading-bar" data-reveal="">

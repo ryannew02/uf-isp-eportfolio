@@ -87,6 +87,16 @@ export interface ExperienceItem {
     label: string;
     names: string[];
   }[];
+  specialMoment?: {
+    eyebrow: string;
+    title: string;
+    intro: string;
+    quotes: {
+      topic: string;
+      text: string;
+      speaker: string;
+    }[];
+  };
   narrative: string[];
   projectSpotlight?: ProjectSpotlight;
   courses: CourseItem[];
@@ -126,9 +136,8 @@ export const SOCIAL_LINKS: SocialLinkItem[] = [
   {
     id: 'linkedin',
     label: 'LinkedIn',
-    // TODO: Replace with your direct LinkedIn profile URL (e.g., https://www.linkedin.com/in/ryan-juergens)
-    href: 'https://www.linkedin.com/search/results/all/?keywords=Ryan%20Juergens%20University%20of%20Florida',
-    displayText: 'Ryan Juergens on LinkedIn',
+    href: 'https://www.linkedin.com/in/ryan-juergens-020118187',
+    displayText: 'linkedin.com/in/ryan-juergens-020118187',
   },
   {
     id: 'github',
@@ -206,6 +215,15 @@ export const HOME_CONTENT = {
     ],
     liveUrl: 'https://ondaclara-water.cloud.run',
   },
+  favoriteQuote: {
+    eyebrow: 'Favorite Quote',
+    quote:
+      "When neighbors needed water, we went and offered it, whatever support they need. Still, if you need us, we're here and we always help.",
+    attribution: 'Elisângela',
+    role: 'Recanto dos Humildes Resident & Interview Host · São Paulo, Dec 2026',
+    context:
+      'Shared during our 55-minute conversation in Elisângela’s home in Recanto dos Humildes, where she spoke openly about unannounced nightly water shutoffs and how neighbors look out for one another.',
+  },
   highlights: [
     {
       id: 'about-me',
@@ -229,7 +247,7 @@ export const HOME_CONTENT = {
       to: '/experiences',
       ctaLabel: 'Explore Brazil fieldwork',
       image: '/media/team-crocodilo-hous.jpg',
-      imageAlt: 'Team Crocodilo Hous standing together against a yellow wall in São Paulo',
+      imageAlt: 'Team Crocodilo Hous with interview host Elisângela against a yellow wall in Recanto dos Humildes',
     },
     {
       id: 'skills-learned',
@@ -336,10 +354,10 @@ export const ABOUT_CONTENT = {
         category: 'community',
         type: 'image',
         src: '/media/team-crocodilo-hous.jpg',
-        alt: 'Team Crocodilo Hous smiling together against a bright yellow wall in São Paulo',
+        alt: 'Team Crocodilo Hous smiling together with interview host Elisângela against a bright yellow wall in Recanto dos Humildes',
         caption:
-          'Team Crocodilo Hous together in São Paulo during our OndaClara fieldwork sprint.',
-        location: 'São Paulo · Brazil',
+          'Team Crocodilo Hous with our host Elisângela outside her home in Recanto dos Humildes after our 55-minute community interview.',
+        location: 'Recanto dos Humildes · São Paulo',
         date: 'December 2026',
         orientation: 'landscape',
       },
@@ -490,13 +508,13 @@ export const EXPERIENCES_CONTENT = {
       secondaryCaption:
         'Recanto dos Humildes in São Paulo, where rooftop water tanks reflect the daily realities of water access that inspired OndaClara.',
       teamImage: '/media/team-crocodilo-hous.jpg',
-      teamAlt: 'Team Crocodilo Hous smiling together against a yellow wall in São Paulo',
+      teamAlt: 'Team Crocodilo Hous smiling together with interview host Elisângela against a yellow wall in Recanto dos Humildes',
       teamCaption:
-        'Team Crocodilo Hous together in São Paulo while designing and testing OndaClara.',
+        'Team Crocodilo Hous with our host Elisângela outside her home in Recanto dos Humildes after our 55-minute interview.',
       partnersAndMentors: [
         {
           label: 'Community Partners',
-          names: ['Recanto dos Humildes Residents', 'Agência Queixadas'],
+          names: ['Elisângela (Interview Host)', 'Recanto dos Humildes Residents', 'Agência Queixadas'],
         },
         {
           label: 'Academic & Program Leadership',
@@ -507,6 +525,24 @@ export const EXPERIENCES_CONTENT = {
           names: ['Zion', 'Bia', 'Lucas', 'Isabella', 'Ryan'],
         },
       ],
+      specialMoment: {
+        eyebrow: 'Special Moment · Community Interview',
+        title: 'Listening Inside Elisângela’s Home',
+        intro:
+          'One of the most defining hours of the trip was sitting down in Recanto dos Humildes with Elisângela, a mother of two who has lived in the neighborhood for over 20 years. Her candor turned abstract housing research into the lived realities behind OndaClara.',
+        quotes: [
+          {
+            topic: 'On Unannounced Nightly Water Shutoffs',
+            text: "Look, the water does go out. Thank God we have a water tank, so we don't really feel the shortage. But for people who don't have a water tank, like my neighbor, she didn't have one and used to come ask us for water at night because she had her baby, so we'd give her buckets of water.",
+            speaker: 'Elisângela · Recanto dos Humildes',
+          },
+          {
+            topic: 'On Real Inclusion for Her Son Theo',
+            text: 'Taking the easy way doesn’t help him grow. He needs to do things like the other kids, because he is capable.',
+            speaker: 'Elisângela · Recanto dos Humildes',
+          },
+        ],
+      },
       narrative: [
         "In December 2026, I traveled to São Paulo and the periphery community of Recanto dos Humildes with the University of Florida's 'Developing Innovative Housing Solutions with AI' program, led by Dr. Sanethia Thomas in partnership with the UF International Center and campus b. Rather than arriving with a pre-packaged software pitch, our cohort started by walking the neighborhood and listening to residents and grassroots leaders at Agência Queixadas.",
         "Through those conversations, one reality stood out clearly: reliable water access and transparent reporting channels directly affect housing dignity and community health. Formal reporting systems are often buried behind complicated portals and dense forms that leave out older residents or neighbors with uneven connectivity.",

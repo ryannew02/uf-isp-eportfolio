@@ -93,6 +93,25 @@ export function ExperiencesPage() {
                     {exp.teamCaption && <figcaption>{exp.teamCaption}</figcaption>}
                   </figure>
                 )}
+
+                {exp.specialMoment && (
+                  <div className="fieldwork-moment-box" data-reveal="">
+                    <span className="eyebrow">{exp.specialMoment.eyebrow}</span>
+                    <h3 className="fieldwork-moment-title">{exp.specialMoment.title}</h3>
+                    <p className="fieldwork-moment-intro">{exp.specialMoment.intro}</p>
+                    <div className="fieldwork-quotes-stack">
+                      {exp.specialMoment.quotes.map((q) => (
+                        <figure key={q.topic} className="fieldwork-quote-item">
+                          <span className="mono-label" style={{ color: 'var(--accent-orange)' }}>
+                            {q.topic}
+                          </span>
+                          <blockquote className="fieldwork-quote-body">“{q.text}”</blockquote>
+                          <figcaption className="mono-label">{q.speaker}</figcaption>
+                        </figure>
+                      ))}
+                    </div>
+                  </div>
+                )}
               </div>
 
               <aside

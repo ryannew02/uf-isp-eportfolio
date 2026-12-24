@@ -3,7 +3,8 @@
 Editorial 5-page ePortfolio documenting my global learning journey through the University of Florida International Scholars Program (ISP), including **UF in Brazil: Developing Innovative Housing Solutions with AI** (São Paulo & Recanto dos Humildes, Dec 2026) and the **OndaClara** water reporting and community advocacy platform.
 
 ## Live Site
-- **Cloud Run**: https://ryan-juergens-isp-eportfolio-820955134541.us-east1.run.app
+- **Custom URL**: https://ryan-global-gator.cloud.run
+- **Default Cloud Run URL**: https://ryan-juergens-isp-eportfolio-820955134541.us-east1.run.app
 
 ## Quick Content Edits
 
