@@ -82,6 +82,17 @@ export function ExperiencesPage() {
                     ))}
                   </div>
                 )}
+
+                {exp.teamImage && (
+                  <figure className="experience-interlude" data-reveal="delay-1">
+                    <img
+                      src={exp.teamImage}
+                      alt={exp.teamAlt || exp.programTitle}
+                      loading="lazy"
+                    />
+                    {exp.teamCaption && <figcaption>{exp.teamCaption}</figcaption>}
+                  </figure>
+                )}
               </div>
 
               <aside

@@ -1,11 +1,46 @@
-import { useEffect, useState } from 'react';
-import { Download, Expand, FileText, MapPin, Play } from 'lucide-react';
-import { ABOUT_CONTENT, SITE_META } from '../data/portfolioContent';
+import { useEffect, useMemo, useState } from 'react';
+import { Download, Expand, FileText, MapPin, Palette, Play } from 'lucide-react';
+import {
+  ABOUT_CONTENT,
+  SITE_META,
+  type GalleryCategory,
+  type GalleryItem,
+} from '../data/portfolioContent';
 import { LightboxModal } from '../components/LightboxModal';
+
+type FilterKey = 'all' | GalleryCategory;
+
+const FILTER_OPTIONS: { key: FilterKey; label: string }[] = [
+  { key: 'all', label: 'All Frames' },
+  { key: 'community', label: 'Community & Team' },
+  { key: 'murals', label: 'Street Art & Murals' },
+  { key: 'landscapes', label: 'Landscapes' },
+];
+
+function computeMosaicSpans(items: GalleryItem[]): ('wide' | 'tall' | 'half' | 'full')[] {
+  const spans: ('wide' | 'tall' | 'half' | 'full')[] = [];
+  for (let i = 0; i < items.length; i += 2) {
+    const first = items[i];
+    const second = items[i + 1];
+    if (!second) {
+      spans.push('full');
+      break;
+    }
+    if (first.orientation === 'landscape' && second.orientation === 'portrait') {
+      spans.push('wide', 'tall');
+    } else if (first.orientation === 'portrait' && second.orientation === 'landscape') {
+      spans.push('tall', 'wide');
+    } else {
+      spans.push('half', 'half');
+    }
+  }
+  return spans;
+}
 
 export function AboutPage() {
   const [resumeExists, setResumeExists] = useState<boolean | null>(null);
   const [showResumeFallback, setShowResumeFallback] = useState(false);
+  const [activeFilter, setActiveFilter] = useState<FilterKey>('all');
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   useEffect(() => {
@@ -23,6 +58,13 @@ export function AboutPage() {
       active = false;
     };
   }, []);
+
+  const filteredItems = useMemo(() => {
+    if (activeFilter === 'all') return ABOUT_CONTENT.gallery.items;
+    return ABOUT_CONTENT.gallery.items.filter((item) => item.category === activeFilter);
+  }, [activeFilter]);
+
+  const tileSpans = useMemo(() => computeMosaicSpans(filteredItems), [filteredItems]);
 
   return (
     <>
@@ -188,17 +230,42 @@ export function AboutPage() {
             </p>
           </div>
 
+          <div className="gallery-filter-bar" role="tablist" aria-label="Filter gallery by category">
+            {FILTER_OPTIONS.map((opt) => {
+              const count =
+                opt.key === 'all'
+                  ? ABOUT_CONTENT.gallery.items.length
+                  : ABOUT_CONTENT.gallery.items.filter((i) => i.category === opt.key).length;
+              const isActive = activeFilter === opt.key;
+              return (
+                <button
+                  key={opt.key}
+                  type="button"
+                  role="tab"
+                  aria-selected={isActive}
+                  className={`gallery-filter-btn ${isActive ? 'active' : ''}`}
+                  onClick={() => {
+                    setActiveFilter(opt.key);
+                    setLightboxIndex(null);
+                  }}
+                >
+                  <span>{opt.label}</span>
+                  <span className="gallery-filter-count">{count}</span>
+                </button>
+              );
+            })}
+          </div>
+
           <div className="gallery-mosaic">
-            {ABOUT_CONTENT.gallery.items.map((item, index) => {
-              const isWide = item.orientation === 'landscape';
+            {filteredItems.map((item, index) => {
+              const spanClass = `gallery-tile-${tileSpans[index] || 'half'}`;
               return (
                 <button
                   key={item.id}
                   type="button"
-                  className={`gallery-tile ${isWide ? 'gallery-tile-wide' : 'gallery-tile-tall'}`}
+                  className={`gallery-tile ${spanClass}`}
                   onClick={() => setLightboxIndex(index)}
                   aria-label={`Open full-screen view: ${item.figure}, ${item.location}`}
-                  data-reveal={index % 2 === 1 ? 'delay-1' : ''}
                 >
                   <div className="gallery-tile-frame">
                     <img
@@ -236,6 +303,12 @@ export function AboutPage() {
                       </span>
                     </div>
                     <p className="gallery-caption">{item.caption}</p>
+                    {item.artistCredit && (
+                      <span className="gallery-artist-credit">
+                        <Palette size={12} aria-hidden="true" />
+                        <span>{item.artistCredit}</span>
+                      </span>
+                    )}
                   </div>
                 </button>
               );
@@ -246,7 +319,7 @@ export function AboutPage() {
 
       {lightboxIndex !== null && (
         <LightboxModal
-          items={ABOUT_CONTENT.gallery.items}
+          items={filteredItems}
           activeIndex={lightboxIndex}
           onClose={() => setLightboxIndex(null)}
           onChangeIndex={(nextIdx) => setLightboxIndex(nextIdx)}

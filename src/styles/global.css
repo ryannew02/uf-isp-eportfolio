@@ -1132,9 +1132,48 @@ a {
   grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
   gap: 32px;
   align-items: end;
-  padding-bottom: 34px;
-  margin-bottom: 40px;
+  padding-bottom: 30px;
+  margin-bottom: 24px;
   border-bottom: 1px solid var(--rule-strong);
+}
+
+.gallery-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.gallery-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--rule-hairline);
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--ink-muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.gallery-filter-btn:hover {
+  border-color: var(--accent-orange);
+  color: var(--accent-orange);
+}
+
+.gallery-filter-btn.active {
+  background: var(--accent-navy);
+  border-color: var(--accent-navy);
+  color: #ffffff;
+}
+
+.gallery-filter-count {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  opacity: 0.78;
 }
 
 .gallery-mosaic {
@@ -1161,6 +1200,14 @@ a {
 
 .gallery-tile-tall {
   grid-column: span 5;
+}
+
+.gallery-tile-half {
+  grid-column: span 6;
+}
+
+.gallery-tile-full {
+  grid-column: span 12;
 }
 
 .gallery-tile-frame {
@@ -1247,6 +1294,35 @@ a {
   font-size: 0.93rem;
   line-height: 1.62;
   color: var(--ink-muted);
+}
+
+.gallery-artist-credit {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 9px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--bg-linen);
+  border: 1px solid var(--rule-hairline);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--accent-navy);
+}
+
+.lightbox-credit {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(251, 146, 60, 0.16);
+  border: 1px solid rgba(251, 146, 60, 0.35);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: #fed7aa;
 }
 
 /* Darkroom Cinema Lightbox */
@@ -2396,7 +2472,9 @@ a {
   }
 
   .gallery-tile-wide,
-  .gallery-tile-tall {
+  .gallery-tile-tall,
+  .gallery-tile-half,
+  .gallery-tile-full {
     grid-column: span 12;
   }
 

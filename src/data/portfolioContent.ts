@@ -20,9 +20,12 @@ export interface HighlightCard {
   imageAlt: string;
 }
 
+export type GalleryCategory = 'community' | 'murals' | 'landscapes';
+
 export interface GalleryItem {
   id: string;
   figure: string;
+  category: GalleryCategory;
   type: 'image' | 'video';
   src: string;
   poster?: string;
@@ -31,6 +34,8 @@ export interface GalleryItem {
   location: string;
   date: string;
   orientation: 'landscape' | 'portrait';
+  /** Credit muralists, artists, or photographers where applicable */
+  artistCredit?: string;
 }
 
 export interface CourseItem {
@@ -75,6 +80,9 @@ export interface ExperienceItem {
   secondaryImage?: string;
   secondaryAlt?: string;
   secondaryCaption?: string;
+  teamImage?: string;
+  teamAlt?: string;
+  teamCaption?: string;
   partnersAndMentors: {
     label: string;
     names: string[];
@@ -179,9 +187,9 @@ export const HOME_CONTENT = {
     tagline: '“Sua voz, Sua comunidade.”',
     summary:
       'Alongside residents of Recanto dos Humildes, Agência Queixadas, Dr. Sanethia Thomas, and Team Crocodilo Hous, I helped design and build OndaClara, an independent, multilingual water reporting and advocacy platform crafted for universal accessibility and with a focus on community driven change.',
-    image: '/media/rio-hillside-golden-hour.jpg',
-    imageAlt: 'Golden hour sunlight across hillside neighborhoods in Rio de Janeiro with Corcovado in the distance',
-    photoLocation: 'Rio de Janeiro · Brazil',
+    image: '/media/recanto-dos-humildes-panorama.jpg',
+    imageAlt: 'View over the brick rooftops and blue rooftop water tanks of Recanto dos Humildes in São Paulo',
+    photoLocation: 'Recanto dos Humildes · São Paulo',
     pillars: [
       {
         label: 'Community-Driven Reporting',
@@ -208,8 +216,8 @@ export const HOME_CONTENT = {
         'From Sarasota to Gainesville and Brazil. Read my personal story and explore my travel gallery.',
       to: '/about',
       ctaLabel: 'Read my story',
-      image: '/media/christ-the-redeemer.jpg',
-      imageAlt: 'Christ the Redeemer under a vivid blue Brazilian sky',
+      image: '/media/agencia-queixadas-cohort.jpg',
+      imageAlt: 'UF in Brazil cohort with Agência Queixadas residents in Recanto dos Humildes',
     },
     {
       id: 'brazil-ondaclara',
@@ -220,8 +228,8 @@ export const HOME_CONTENT = {
         'Fieldwork in São Paulo and Recanto dos Humildes alongside my work building OndaClara.',
       to: '/experiences',
       ctaLabel: 'Explore Brazil fieldwork',
-      image: '/media/uf-brazil-cohort.jpg',
-      imageAlt: 'UF in Brazil cohort holding the University of Florida flag',
+      image: '/media/team-crocodilo-hous.jpg',
+      imageAlt: 'Team Crocodilo Hous standing together against a yellow wall in São Paulo',
     },
     {
       id: 'skills-learned',
@@ -232,8 +240,8 @@ export const HOME_CONTENT = {
         'Five personal reflections on the habits and engineering lessons I brought home from Brazil.',
       to: '/skills',
       ctaLabel: 'See skills learned',
-      image: '/media/rio-hillside-golden-hour.jpg',
-      imageAlt: 'Golden sunlight overlooking Brazilian hillside neighborhoods',
+      image: '/media/mural-crowned-child-gravetos.jpg',
+      imageAlt: 'Community mural by @gravetos in Recanto dos Humildes depicting a crowned child arranging colorful homes',
     },
     {
       id: 'the-aftermath',
@@ -275,10 +283,10 @@ export const ABOUT_CONTENT = {
   firstGlobalExperience: {
     eyebrow: 'Turning Point',
     title: 'My First Global Experience',
-    location: 'Rio de Janeiro, Brazil · Dec 2026',
-    image: '/media/rio-hillside-golden-hour.jpg',
-    alt: 'Warm golden light across hillside neighborhoods in Rio de Janeiro with Corcovado in the distance',
-    caption: 'Late-afternoon light over Rio de Janeiro during our UF in Brazil journey.',
+    location: 'Agência Queixadas · Recanto dos Humildes, São Paulo · Dec 2026',
+    image: '/media/agencia-queixadas-cohort.jpg',
+    alt: 'UF in Brazil cohort gathered together with Agência Queixadas community members in Recanto dos Humildes, São Paulo',
+    caption: 'Our UF cohort with community members outside Agência Queixadas in Recanto dos Humildes.',
     pullQuote:
       "The goal stopped being building an impressive AI demo and became building something a neighbor can actually use in their own language.",
     paragraphs: [
@@ -291,24 +299,122 @@ export const ABOUT_CONTENT = {
     eyebrow: 'Visual Field Notes',
     title: 'My Life Through a Camera Lens...',
     intro:
-      'Snapshots from my global learning journey across Brazil. Select any frame to inspect it full-screen.',
+      'Snapshots from my global learning journey across São Paulo and Rio de Janeiro, featuring community moments and local street murals. Select any frame to inspect it full-screen.',
     // TODO: Add more personal photos or short .mp4 clips to public/media/ and append entries here.
     items: [
       {
-        id: 'uf-cohort',
+        id: 'agencia-queixadas',
         figure: 'FIG. 01',
+        category: 'community',
+        type: 'image',
+        src: '/media/agencia-queixadas-cohort.jpg',
+        alt: 'UF in Brazil cohort standing together with Agência Queixadas residents in front of the colorful neighborhood mural',
+        caption:
+          'Gathered outside Agência Queixadas in Recanto dos Humildes with local residents and our UF cohort.',
+        location: 'Recanto dos Humildes · São Paulo',
+        date: 'December 2026',
+        orientation: 'landscape',
+      },
+      {
+        id: 'mural-smartphone',
+        figure: 'FIG. 02',
+        category: 'murals',
+        type: 'image',
+        src: '/media/mural-smartphone-joks.jpg',
+        alt: 'Vibrant street mural of a smiling boy in a backwards green cap looking at a smartphone',
+        caption:
+          'Playful corner mural in Recanto dos Humildes depicting a young neighbor looking down at a smartphone.',
+        location: 'Recanto dos Humildes · São Paulo',
+        date: 'December 2026',
+        orientation: 'portrait',
+        // TODO: Double-check tag spelling if the artist goes by a different handle.
+        artistCredit: 'Mural by Joks',
+      },
+      {
+        id: 'team-crocodilo-hous',
+        figure: 'FIG. 03',
+        category: 'community',
+        type: 'image',
+        src: '/media/team-crocodilo-hous.jpg',
+        alt: 'Team Crocodilo Hous smiling together against a bright yellow wall in São Paulo',
+        caption:
+          'Team Crocodilo Hous together in São Paulo during our OndaClara fieldwork sprint.',
+        location: 'São Paulo · Brazil',
+        date: 'December 2026',
+        orientation: 'landscape',
+      },
+      {
+        id: 'recanto-panorama',
+        figure: 'FIG. 04',
+        category: 'landscapes',
+        type: 'image',
+        src: '/media/recanto-dos-humildes-panorama.jpg',
+        alt: 'Wide panoramic view of Recanto dos Humildes rooftops with blue water tanks and the Perus hillside beyond',
+        caption:
+          'Looking out across Recanto dos Humildes in São Paulo, where rooftop blue water tanks tell the daily story of neighborhood water storage.',
+        location: 'Recanto dos Humildes · São Paulo',
+        date: 'December 2026',
+        orientation: 'landscape',
+      },
+      {
+        id: 'mural-crowned-child',
+        figure: 'FIG. 05',
+        category: 'murals',
+        type: 'image',
+        src: '/media/mural-crowned-child-gravetos.jpg',
+        alt: 'Mural of a monochrome barefoot child wearing a golden crown while arranging brightly colored miniature houses beneath a kite',
+        caption:
+          'A striking neighborhood mural in Recanto dos Humildes showing a crowned child carefully placing colorful homes beneath a kite.',
+        location: 'Recanto dos Humildes · São Paulo',
+        date: 'December 2026',
+        orientation: 'landscape',
+        artistCredit: 'Mural by @gravetos',
+      },
+      {
+        id: 'mural-elder',
+        figure: 'FIG. 06',
+        category: 'murals',
+        type: 'image',
+        src: '/media/mural-elder-ectoplasma-lari.jpg',
+        alt: 'Colorful mural of a golden Indigenous elder wearing an ornate headdress facing a glowing blue earth and yellow love plane',
+        caption:
+          'Vivid wall mural honoring ancestral wisdom and environmental harmony along a residential street in Recanto dos Humildes.',
+        location: 'Recanto dos Humildes · São Paulo',
+        date: 'December 2026',
+        orientation: 'landscape',
+        artistCredit: 'Mural by Ectoplasma & Lari',
+      },
+      {
+        id: 'mural-wheelchair',
+        figure: 'FIG. 07',
+        category: 'murals',
+        type: 'image',
+        src: '/media/mural-wheelchair-gravetos-silvio.jpg',
+        alt: 'Street mural featuring a smiling girl in a colorful wheelchair holding a bird beside a boy in a traditional Northeastern hat',
+        caption:
+          'Collaborative street mural in Recanto dos Humildes celebrating joy, inclusion, and Northeastern Brazilian heritage.',
+        location: 'Recanto dos Humildes · São Paulo',
+        date: 'December 2026',
+        orientation: 'landscape',
+        artistCredit: 'Mural by @gravetos & @silvio_grafite',
+      },
+      {
+        id: 'uf-cohort',
+        figure: 'FIG. 08',
+        category: 'community',
         type: 'image',
         src: '/media/uf-brazil-cohort.jpg',
         alt: 'UF in Brazil cohort holding the University of Florida flag on a sunny terrace',
         caption:
           'Gators abroad: our UF in Brazil cohort alongside Dr. Sanethia Thomas, holding the University of Florida banner high above the hills.',
-        location: 'Brazil · UF in Brazil Cohort',
+        location: 'Rio de Janeiro · UF in Brazil Cohort',
         date: 'December 2026',
         orientation: 'landscape',
       },
       {
         id: 'cristo-redentor',
-        figure: 'FIG. 02',
+        figure: 'FIG. 09',
+        category: 'landscapes',
         type: 'image',
         src: '/media/christ-the-redeemer.jpg',
         alt: 'Christ the Redeemer statue photographed under a clear deep blue sky',
@@ -319,8 +425,22 @@ export const ABOUT_CONTENT = {
         orientation: 'portrait',
       },
       {
+        id: 'copacabana-fort',
+        figure: 'FIG. 10',
+        category: 'landscapes',
+        type: 'image',
+        src: '/media/copacabana-fort-rio.jpg',
+        alt: 'Brazilian flag flying over Forte de Copacabana with rocky coastline, gentle ocean waves, and distant Rio mountains',
+        caption:
+          'The Brazilian flag flying over Forte de Copacabana along the bright blue shoreline of Rio de Janeiro.',
+        location: 'Forte de Copacabana · Rio de Janeiro',
+        date: 'December 2026',
+        orientation: 'landscape',
+      },
+      {
         id: 'atlantic-sunrise',
-        figure: 'FIG. 03',
+        figure: 'FIG. 11',
+        category: 'landscapes',
         type: 'image',
         src: '/media/ocean-sunrise-horizon.jpg',
         alt: 'Warm orange sun rising over gentle ocean waves reflecting amber light onto wet sand',
@@ -332,7 +452,8 @@ export const ABOUT_CONTENT = {
       },
       {
         id: 'hillside-golden-hour',
-        figure: 'FIG. 04',
+        figure: 'FIG. 12',
+        category: 'landscapes',
         type: 'image',
         src: '/media/rio-hillside-golden-hour.jpg',
         alt: 'Golden hour panoramic view of hillside neighborhoods in Rio de Janeiro with Corcovado silhouetted in the distance',
@@ -364,10 +485,14 @@ export const EXPERIENCES_CONTENT = {
       heroAlt: 'UF in Brazil cohort smiling together with the University of Florida banner',
       heroCaption:
         'Our University of Florida cohort during UF in Brazil: Developing Innovative Housing Solutions with AI (Dec 2026).',
-      secondaryImage: '/media/rio-hillside-golden-hour.jpg',
-      secondaryAlt: 'Hillside neighborhoods in Rio de Janeiro glowing in warm golden hour sunlight',
+      secondaryImage: '/media/recanto-dos-humildes-panorama.jpg',
+      secondaryAlt: 'Rooftops and blue water storage tanks across Recanto dos Humildes in São Paulo',
       secondaryCaption:
-        'Golden hour over hillside neighborhoods in Rio de Janeiro, Brazil, part of our broader UF in Brazil reflections on housing equity and local infrastructure.',
+        'Recanto dos Humildes in São Paulo, where rooftop water tanks reflect the daily realities of water access that inspired OndaClara.',
+      teamImage: '/media/team-crocodilo-hous.jpg',
+      teamAlt: 'Team Crocodilo Hous smiling together against a yellow wall in São Paulo',
+      teamCaption:
+        'Team Crocodilo Hous together in São Paulo while designing and testing OndaClara.',
       partnersAndMentors: [
         {
           label: 'Community Partners',

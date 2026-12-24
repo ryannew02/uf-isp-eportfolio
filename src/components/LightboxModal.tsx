@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { ChevronLeft, ChevronRight, MapPin, X } from 'lucide-react';
+import { ChevronLeft, ChevronRight, MapPin, Palette, X } from 'lucide-react';
 import type { GalleryItem } from '../data/portfolioContent';
 
 interface LightboxModalProps {
@@ -131,6 +131,12 @@ export function LightboxModal({
               </span>
             </span>
             <p className="lightbox-caption-text">{current.caption}</p>
+            {current.artistCredit && (
+              <span className="lightbox-credit">
+                <Palette size={12} aria-hidden="true" />
+                <span>{current.artistCredit}</span>
+              </span>
+            )}
           </div>
 
           {items.length > 1 && (
