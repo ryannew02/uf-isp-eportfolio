@@ -108,7 +108,7 @@ export const SITE_META = {
   hometown: 'Sarasota, Florida',
   githubHandle: 'ryannew02',
   copyrightYear: 2026,
-  // Drop your resume PDF at public/resume.pdf — the About page checks /resume.pdf automatically.
+  // Drop your resume PDF at public/resume.pdf. The About page checks /resume.pdf automatically.
   resumePath: '/resume.pdf',
   // TODO: Update with your preferred contact email if it ever changes.
   contactEmail: 'Ryanjuergens@mail.com',
@@ -160,7 +160,7 @@ export const HOME_CONTENT = {
   greeting: 'Hello.',
   greetingItalic: "I'm Ryan Juergens.",
   lead:
-    'A Computer Science student from Sarasota, Florida discovering what happens when engineering starts with humility, cross-cultural listening, and community trust.',
+    'A Computer Science student from Sarasota, Florida learning what happens when software engineering begins with real community listening.',
   bioParagraphs: [
     "I joined the University of Florida's International Scholars Program because I wanted my technical education to stretch beyond algorithms and lecture halls into the real communities software touches.",
     "Traveling to São Paulo and Rio de Janeiro December 2026 changed how I build applications. If you're a fellow Gator wondering whether study abroad belongs in a STEM degree, take the leap, stepping into an unfamiliar world is the surest way to grow as both an engineer and a Gator.",
@@ -189,7 +189,7 @@ export const HOME_CONTENT = {
       },
       {
         label: 'Built With Accessibility in Mind',
-        detail: 'Clear, multilingual, mobile-first design usable by neighbors of every age and background',
+        detail: 'Multilingual, mobile-first design built so neighbors of every age can use it comfortably',
       },
       {
         label: 'WhatsApp Bot',
@@ -205,7 +205,7 @@ export const HOME_CONTENT = {
       eyebrow: 'Background & Field Notes',
       title: 'About Me & Through a Camera Lens',
       summary:
-        'From Sarasota, Florida to Gainesville and Brazil—my personal story, resume folio, first global turning point, and visual gallery.',
+        'From Sarasota to Gainesville and Brazil. Read my personal story and explore my travel gallery.',
       to: '/about',
       ctaLabel: 'Read my story',
       image: '/media/christ-the-redeemer.jpg',
@@ -217,7 +217,7 @@ export const HOME_CONTENT = {
       eyebrow: 'Study Abroad & AI Engineering',
       title: 'Global Experiences & OndaClara',
       summary:
-        'Fieldwork in São Paulo and Recanto dos Humildes, community partners, UF coursework, and an interactive look inside OndaClara.',
+        'Fieldwork in São Paulo and Recanto dos Humildes alongside my work building OndaClara.',
       to: '/experiences',
       ctaLabel: 'Explore Brazil fieldwork',
       image: '/media/uf-brazil-cohort.jpg',
@@ -229,7 +229,7 @@ export const HOME_CONTENT = {
       eyebrow: 'Five Global Competencies',
       title: 'What I Learned Abroad',
       summary:
-        'Adaptability, independence, resilience, cultural awareness, and human-centered, ethical AI engineering forged outside my comfort zone.',
+        'Five personal reflections on the habits and engineering lessons I brought home from Brazil.',
       to: '/skills',
       ctaLabel: 'See skills learned',
       image: '/media/rio-hillside-golden-hour.jpg',
@@ -241,7 +241,7 @@ export const HOME_CONTENT = {
       eyebrow: 'Reflective Synthesis',
       title: 'The Aftermath: Now What?',
       summary:
-        'A long-form essay connecting community listening in Brazil to UF mentorship, campus leadership, and my path beyond May 2028.',
+        'A closing essay connecting community fieldwork in Brazil to campus life at UF and my plans beyond May 2028.',
       to: '/aftermath',
       ctaLabel: 'Read final thoughts',
       image: '/media/ocean-sunrise-horizon.jpg',
@@ -265,7 +265,7 @@ export const ABOUT_CONTENT = {
     src: '/media/christ-the-redeemer.jpg',
     alt: 'Christ the Redeemer rising against a vivid blue Brazilian sky during the UF in Brazil program',
     plate: 'PLATE 02',
-    caption: 'Looking up at Corcovado — perspective gained during UF in Brazil, Dec 2026',
+    caption: 'Looking up at Corcovado during UF in Brazil, Dec 2026.',
   },
   storyParagraphs: [
     "Growing up in Sarasota, Florida, I was drawn early to how devices work systems with my dad at a young age. Arriving at the University of Florida to study Computer Science surrounded me with ambitious builders, yet I quickly realized that technical skills alone never tell you which problems truly matter.",
@@ -278,20 +278,20 @@ export const ABOUT_CONTENT = {
     location: 'Rio de Janeiro, Brazil · Dec 2026',
     image: '/media/rio-hillside-golden-hour.jpg',
     alt: 'Warm golden light across hillside neighborhoods in Rio de Janeiro with Corcovado in the distance',
-    caption: 'Late-afternoon light over Rio de Janeiro—part of our UF in Brazil journey.',
+    caption: 'Late-afternoon light over Rio de Janeiro during our UF in Brazil journey.',
     pullQuote:
-      "The goal stopped being 'build an impressive AI demo' and became 'build something a neighbor can actually use in thirty seconds, in their own language, without barriers.'",
+      "The goal stopped being building an impressive AI demo and became building something a neighbor can actually use in their own language.",
     paragraphs: [
-      "Boarding the flight to Brazil for UF in Brazil: Developing Innovative Housing Solutions with AI marked my first time applying computer science in an international community setting. Almost immediately, the scale, warmth, and complexity of São Paulo and its periphery neighborhoods turned abstract conversations about housing and infrastructure into vivid human stories.",
-      "What stayed with me most wasn't any landmark—it was sitting with residents of Recanto dos Humildes and local leaders at Agência Queixadas, hearing firsthand how everyday water interruptions affect families, elders, and small businesses. Listening closely revealed why formal reporting portals fail: account walls, text-dense forms, and unfamiliar platforms quietly shut out the very people they claim to serve.",
-      "That shift—from building for a syllabus rubric to building alongside a living community—is the moment my global identity truly began.",
+      "Boarding the flight to Brazil for UF in Brazil: Developing Innovative Housing Solutions with AI marked my first time applying computer science in an international community setting. Almost immediately, experiencing São Paulo and its surrounding neighborhoods turned abstract classroom topics about housing into real human stories.",
+      "What stayed with me most was not any landmark. It was sitting with residents of Recanto dos Humildes and local leaders at Agência Queixadas, hearing firsthand how daily water interruptions affect local families. Listening closely revealed why formal reporting portals fail, because dense forms and unfamiliar platforms quietly shut out the people they claim to serve.",
+      "That shift from building for a class rubric to building alongside a real community is where my global perspective truly started.",
     ],
   },
   gallery: {
     eyebrow: 'Visual Field Notes',
     title: 'My Life Through a Camera Lens...',
     intro:
-      'Frames from my global learning journey—moments of Gator fellowship, hillside golden hours, and quiet coastal mornings. Select any frame to enter the full-screen gallery.',
+      'Snapshots from my global learning journey across Brazil. Select any frame to inspect it full-screen.',
     // TODO: Add more personal photos or short .mp4 clips to public/media/ and append entries here.
     items: [
       {
@@ -313,7 +313,7 @@ export const ABOUT_CONTENT = {
         src: '/media/christ-the-redeemer.jpg',
         alt: 'Christ the Redeemer statue photographed under a clear deep blue sky',
         caption:
-          'Standing beneath Cristo Redentor under a cloudless sky—a pause to take in the scale of the journey and the mentors who made it possible.',
+          'Standing beneath Cristo Redentor under a cloudless sky, taking a quiet pause to appreciate the journey and the mentors who made it possible.',
         location: 'Corcovado · Rio de Janeiro',
         date: 'December 2026',
         orientation: 'portrait',
@@ -325,7 +325,7 @@ export const ABOUT_CONTENT = {
         src: '/media/ocean-sunrise-horizon.jpg',
         alt: 'Warm orange sun rising over gentle ocean waves reflecting amber light onto wet sand',
         caption:
-          'First light over the Atlantic horizon—quiet mornings that gave space to journal, process fieldwork, and ask what comes next.',
+          'First light over the Atlantic horizon. Quiet mornings gave me space to journal and reflect on our fieldwork.',
         location: 'Atlantic Coast · Brazil',
         date: 'December 2026',
         orientation: 'portrait',
@@ -337,7 +337,7 @@ export const ABOUT_CONTENT = {
         src: '/media/rio-hillside-golden-hour.jpg',
         alt: 'Golden hour panoramic view of hillside neighborhoods in Rio de Janeiro with Corcovado silhouetted in the distance',
         caption:
-          'Golden hour across hillside communities in Rio de Janeiro—a vivid reminder of architectural ingenuity, resilience, and neighborhood pride.',
+          'Golden hour across hillside communities in Rio de Janeiro, capturing the resilience and neighborhood pride visible across the city.',
         location: 'Rio de Janeiro · Brazil',
         date: 'December 2026',
         orientation: 'landscape',
@@ -350,7 +350,7 @@ export const EXPERIENCES_CONTENT = {
   eyebrow: 'Global Engagement',
   headline: 'These are my global experiences',
   intro:
-    'International learning comes alive where academic inquiry meets community partnership. Here is the fieldwork, collaboration, and coursework shaping my journey as a UF International Scholar.',
+    'International learning comes alive where academic inquiry meets real community partnership. Here is the fieldwork and coursework shaping my path as a UF International Scholar.',
   experiences: [
     {
       id: 'uf-in-brazil-2026',
@@ -367,7 +367,7 @@ export const EXPERIENCES_CONTENT = {
       secondaryImage: '/media/rio-hillside-golden-hour.jpg',
       secondaryAlt: 'Hillside neighborhoods in Rio de Janeiro glowing in warm golden hour sunlight',
       secondaryCaption:
-        'Golden hour over hillside neighborhoods in Rio de Janeiro, Brazil—part of our broader UF in Brazil reflections on housing equity and community-led infrastructure.',
+        'Golden hour over hillside neighborhoods in Rio de Janeiro, Brazil, part of our broader UF in Brazil reflections on housing equity and local infrastructure.',
       partnersAndMentors: [
         {
           label: 'Community Partners',
@@ -383,16 +383,16 @@ export const EXPERIENCES_CONTENT = {
         },
       ],
       narrative: [
-        "In December 2026, I traveled to São Paulo and the periphery community of Recanto dos Humildes with the University of Florida's 'Developing Innovative Housing Solutions with AI' program, led by Dr. Sanethia Thomas in partnership with the UF International Center and campus b. Rather than arriving with a pre-packaged software pitch, our cohort began by listening—walking the neighborhood, meeting residents, and learning from grassroots leaders at Agência Queixadas.",
-        "Through those conversations, one recurring reality stood out clearly: reliable water access and transparent reporting channels directly shape housing dignity and everyday community health. Yet formal reporting systems are frequently buried behind complicated portals, account walls, or dense bureaucratic forms that exclude older residents or neighbors with limited literacy or uneven connectivity.",
-        "Working alongside my teammates on Team Crocodilo Hous—Zion, Bia, Lucas, and Isabella—we channeled those insights into OndaClara ('Sua voz, Sua comunidade.'). Every engineering decision was shaped around community-driven reporting and universal accessibility: straightforward multilingual reporting built for everyday phones, inclusive design choices that welcome residents of every age and background, a WhatsApp Bot meeting neighbors in the messaging app they already open daily, and structured Community Reports that help the neighborhood advocate with collective evidence.",
+        "In December 2026, I traveled to São Paulo and the periphery community of Recanto dos Humildes with the University of Florida's 'Developing Innovative Housing Solutions with AI' program, led by Dr. Sanethia Thomas in partnership with the UF International Center and campus b. Rather than arriving with a pre-packaged software pitch, our cohort started by walking the neighborhood and listening to residents and grassroots leaders at Agência Queixadas.",
+        "Through those conversations, one reality stood out clearly: reliable water access and transparent reporting channels directly affect housing dignity and community health. Formal reporting systems are often buried behind complicated portals and dense forms that leave out older residents or neighbors with uneven connectivity.",
+        "Working alongside my teammates on Team Crocodilo Hous (Zion, Bia, Lucas, and Isabella), we channeled those insights into OndaClara ('Sua voz, Sua comunidade.'). Every engineering decision focused on community-driven reporting and universal accessibility, pairing straightforward multilingual reporting on everyday phones with a WhatsApp Bot and structured Community Reports that help residents advocate with shared evidence.",
       ],
       projectSpotlight: {
         name: 'OndaClara',
         tagline: '“Sua voz, Sua comunidade.”',
         badge: 'Featured Project Spotlight',
         summary:
-          'An independent, multilingual water reporting and advocacy platform crafted for universal accessibility and with a focus on community driven change—combining community-driven web reporting, inclusive design, a WhatsApp Bot, and neighborhood-level insights.',
+          'An independent, multilingual water reporting and advocacy platform crafted for universal accessibility and with a focus on community driven change. OndaClara pairs accessible web reporting with a WhatsApp Bot and neighborhood-level reports.',
         liveUrl: 'https://ondaclara-water.cloud.run',
         repoUrl: 'https://github.com/ryannew02/voicebox-complaints',
         capabilities: [
@@ -402,16 +402,16 @@ export const EXPERIENCES_CONTENT = {
             label: 'Community-Driven Reporting',
             headline: 'Turning Resident Voices Into Collective Action',
             description:
-              'Residents can quickly document water outages, pressure drops, or quality concerns in their own language, building a shared record owned by and serving the neighborhood.',
+              'Residents can quickly document water outages or pressure issues in their own language, building a shared record that serves the neighborhood.',
             impactNote: 'Built from direct conversations with Recanto dos Humildes residents and Agência Queixadas.',
           },
           {
             id: 'accessibility',
             index: '02',
             label: 'Built With Accessibility in Mind',
-            headline: 'Inclusive, Multilingual, Low-Friction Design',
+            headline: 'Inclusive Multilingual Design',
             description:
-              'Clear visual hierarchy, plain-language prompts, multilingual support, and lightweight mobile layouts ensure neighbors of every age, ability, and connectivity level can participate.',
+              'Clear visual hierarchy and plain-language multilingual layouts help neighbors of every age participate comfortably, even on basic mobile connections.',
             impactNote: 'Centers universal usability and human dignity over complicated bureaucratic portals.',
           },
           {
@@ -420,7 +420,7 @@ export const EXPERIENCES_CONTENT = {
             label: 'WhatsApp Bot',
             headline: 'Reporting Inside Everyday Chat',
             description:
-              'A dedicated WhatsApp Bot lets neighbors submit water issues directly inside everyday chat—no extra app install or complicated onboarding required.',
+              'A dedicated WhatsApp Bot lets neighbors submit water issues directly inside everyday chat, with no extra app install needed.',
             impactNote: 'Meets residents inside Brazil’s most trusted daily communication channel.',
           },
           {
@@ -441,7 +441,7 @@ export const EXPERIENCES_CONTENT = {
           title: 'Developing Innovative Housing Solutions with AI',
           term: 'December 2026',
           focus:
-            'Human-centered AI engineering, community-engaged fieldwork, and cross-cultural team design in São Paulo.',
+            'Human-centered AI engineering paired with community-engaged fieldwork in São Paulo.',
           icon: 'cpu',
         },
         {
@@ -449,7 +449,7 @@ export const EXPERIENCES_CONTENT = {
           title: 'Global Learning & Intercultural Reflection',
           term: '2026 – 2028',
           focus:
-            'Connecting international immersion, global citizenship, and ethical computing across the UF International Scholars Program.',
+            'Connecting international immersion with ethical computing across the UF International Scholars Program.',
           icon: 'globe',
         },
       ],
@@ -475,7 +475,7 @@ export const EXPERIENCES_CONTENT = {
         },
       ],
       narrative: [
-        'Add your first reflection paragraph here describing the context, goals, and intercultural discoveries of this experience.',
+        'Add your first reflection paragraph here describing the context and intercultural discoveries of this experience.',
         'Add a second paragraph connecting what you contributed and how it expanded your global perspective.',
       ],
       courses: [
@@ -495,7 +495,7 @@ export const SKILLS_CONTENT = {
   eyebrow: 'Global Competencies',
   heroImage: '/media/rio-hillside-golden-hour.jpg',
   heroAlt: 'Golden sunlight over hillside Brazilian neighborhoods with Corcovado on the horizon',
-  heroHeadline: 'Fieldwork changes how you think, listen, and build.',
+  heroHeadline: 'Fieldwork changes how you listen and how you build.',
   heroSubline: 'Five enduring habits forged through international immersion and community-centered engineering.',
   sectionTitle: 'What I Learned',
   sectionSubtitle: 'Skills that global experiences give you',
@@ -506,9 +506,9 @@ export const SKILLS_CONTENT = {
       title: 'Adaptability',
       contextTag: 'São Paulo · Design Pivot',
       reflection:
-        'Working across languages, unfamiliar transit systems, and evolving fieldwork schedules in São Paulo taught me to stay composed when plans shift. When community feedback in Recanto dos Humildes revealed that a standard web form would leave neighbors behind, our team pivoted cleanly toward community-driven reporting, accessibility-first design, and a WhatsApp Bot.',
+        'Working across languages and evolving fieldwork schedules in São Paulo taught me to stay composed when plans change. When community feedback in Recanto dos Humildes showed that a standard web form would leave neighbors behind, our team pivoted toward community-driven reporting and a WhatsApp Bot built for everyday accessibility.',
       pullQuote:
-        'Adaptability isn’t compromising your standards—it’s listening closely enough to let reality improve your design.',
+        'Adaptability is not compromising your standards. It is listening closely enough to let reality improve your design.',
     },
     {
       number: '02',
@@ -516,7 +516,7 @@ export const SKILLS_CONTENT = {
       title: 'Independence',
       contextTag: 'International Fieldwork · Ownership',
       reflection:
-        'Stepping away from familiar routines in Gainesville and Sarasota pushed me to take full ownership of my learning, logistics, and technical decisions abroad. Navigating a new country while shipping working software under tight timelines built quiet confidence in my ability to show up prepared wherever I land.',
+        'Stepping away from familiar routines in Gainesville and Sarasota pushed me to take full ownership of my travel logistics and technical decisions abroad. Navigating a new country while shipping working software under tight timelines built quiet confidence in my ability to show up prepared anywhere.',
       pullQuote:
         'Confidence grows fastest in the moments where no one hands you a roadmap and you figure out the next step anyway.',
     },
@@ -526,7 +526,7 @@ export const SKILLS_CONTENT = {
       title: 'Resilience',
       contextTag: 'Recanto dos Humildes · Persistence',
       reflection:
-        'Building meaningful tools under real-world conditions brings inevitable friction—uneven connections, late-night debugging, and sobering conversations about systemic inequities that software alone cannot solve. Witnessing the persistence of Recanto dos Humildes residents reframed resilience as steady, collective care rather than pushing through alone.',
+        'Building useful tools under real-world conditions brings inevitable friction, from late-night debugging on uneven connections to sobering conversations about infrastructure gaps that software alone cannot fix. Watching the persistence of Recanto dos Humildes residents reframed resilience as steady collective care rather than pushing through alone.',
       pullQuote:
         'True resilience means staying grounded in purpose even when the problem is larger than a single sprint.',
     },
@@ -536,7 +536,7 @@ export const SKILLS_CONTENT = {
       title: 'Cultural Awareness',
       contextTag: 'Agência Queixadas · Shared Respect',
       reflection:
-        'Collaborating with Brazilian teammates, Agência Queixadas organizers, and local families reminded me that communication reaches far beyond translating words. Respecting local norms, hospitality, and neighborhood history transformed how I ask questions, share credit, and recognize expertise outside academic credentials.',
+        'Collaborating with Brazilian teammates and Agência Queixadas organizers reminded me that real communication goes far beyond translating words. Respecting local hospitality and neighborhood history changed how I ask questions and recognize expertise outside traditional academic credentials.',
       pullQuote:
         'Before asking how technology can help a community, first learn the strength and wisdom already living there.',
     },
@@ -546,9 +546,9 @@ export const SKILLS_CONTENT = {
       title: 'Human-Centered & Ethical AI Engineering',
       contextTag: 'Team Crocodilo Hous · OndaClara',
       reflection:
-        'Developing OndaClara alongside Dr. Sanethia Thomas and Team Crocodilo Hous grounded my Computer Science education in ethics and inclusion. Responsible AI and software engineering demand asking who might be excluded by complicated interfaces, how community-driven reporting empowers neighborhood voices, and how accessibility features turn good intentions into dignified tools.',
+        'Developing OndaClara alongside Dr. Sanethia Thomas and Team Crocodilo Hous grounded my Computer Science education in ethics and inclusion. Responsible engineering starts by asking who a complicated interface might leave out and how thoughtful accessibility turns good intentions into genuinely useful tools.',
       pullQuote:
-        'The hardest engineering questions aren’t about what a model can generate—they’re about who the system serves and who it protects.',
+        'The hardest engineering questions are not about what a model can generate. They are about who the system serves and who it protects.',
     },
   ] as SkillItem[],
 };
@@ -558,36 +558,36 @@ export const AFTERMATH_CONTENT = {
   heroImage: '/media/ocean-sunrise-horizon.jpg',
   heroAlt: 'Sunrise glow over calm ocean waves meeting the shoreline',
   heroHeadline: 'Now what?',
-  heroSubline: 'Carrying global fieldwork forward—at UF, in software engineering, and as a citizen of the world.',
+  heroSubline: 'Carrying global fieldwork forward into my UF coursework and future software engineering career.',
   sectionTitle: 'Final Thoughts',
   byline: 'Ryan Juergens · Computer Science, Class of 2028 · UF International Scholar',
   readingTime: '4 min read',
   pullQuoteBreak:
-    'Behind every dataset is a neighborhood with a voice of its own—and the best engineering begins by listening.',
+    'Behind every dataset is a neighborhood with a voice of its own, and the best engineering begins by listening.',
   signatureRoute: 'Sarasota  →  Gainesville  →  São Paulo',
   sections: [
     {
       numeral: '§ I',
       heading: 'Returning home with a wider lens',
       paragraphs: [
-        'Returning from Brazil to Gainesville felt less like closing a chapter and more like adjusting the focus on a camera lens. The lectures, data structures, and software projects at the University of Florida looked identical on paper, yet the way I read every prompt and problem statement had fundamentally shifted. Once you have sat across from residents in Recanto dos Humildes and listened to them describe what a reliable water report means for their street, it becomes impossible to treat users as abstract personas on a whiteboard.',
-        'That perspective is the lasting gift of the UF International Scholars Program. Travel can easily remain a collection of photographs, but structured reflection—paired with community-engaged mentors like Dr. Sanethia Thomas, campus b, and the organizers at Agência Queixadas—turned a December fieldwork program into an enduring compass for how I want to practice Computer Science.',
+        'Returning from Brazil to Gainesville felt less like closing a chapter and more like adjusting the focus on a camera lens. My coursework and software projects at the University of Florida looked identical on paper, yet the way I read every problem statement had fundamentally shifted. Once you have sat across from residents in Recanto dos Humildes and listened to them describe what a reliable water report means for their street, it becomes impossible to treat users as abstract personas on a whiteboard.',
+        'That perspective is the lasting gift of the UF International Scholars Program. Travel can easily stay a collection of photographs, but structured reflection alongside mentors like Dr. Sanethia Thomas, campus b, and the organizers at Agência Queixadas turned a December fieldwork program into an enduring compass for how I want to practice Computer Science.',
       ],
     },
     {
       numeral: '§ II',
       heading: 'From listening to responsible engineering',
       paragraphs: [
-        'Building OndaClara with Zion, Bia, Lucas, and Isabella on Team Crocodilo Hous taught me that the highest compliment a piece of software can receive is that someone feels respected when they use it. Designing for community-driven reporting, building with universal accessibility in mind, and meeting neighbors inside WhatsApp were not secondary polish items—they were the core engineering work.',
-        'Moving forward in my technical coursework and internships, I want to keep testing AI and web systems against those same ethical questions: Does this lower barriers or raise them? Does it respect every resident by default? Were the people most affected invited into the design process early enough to change its direction?',
+        'Building OndaClara with Zion, Bia, Lucas, and Isabella on Team Crocodilo Hous taught me that the highest compliment software can receive is that someone feels respected when using it. Focusing on community-driven reporting and meeting neighbors inside WhatsApp were not secondary polish items. They were the core engineering work.',
+        'Moving forward in my technical coursework and internships, I want to keep testing AI and web systems against two simple questions: Does this lower barriers for everyday users, and were the people most affected brought into the design process early enough to shape it?',
       ],
     },
     {
       numeral: '§ III',
-      heading: 'Mentorship, campus leadership, and what comes next',
+      heading: 'Campus mentorship and what comes next',
       paragraphs: [
-        'On campus at UF, my next step is paying forward the encouragement that got me on the plane in the first place. Many Computer Science and engineering students assume study abroad doesn’t fit cleanly into a rigorous technical schedule. By sharing my ePortfolio, mentoring younger students exploring ISP, and continuing to collaborate across disciplines, I hope to make global engagement feel within reach for more Gators.',
-        'As I work toward graduating in May 2028, I am looking toward roles in software engineering and human-centered AI where technical rigor serves tangible human outcomes—whether in civic technology, accessible digital infrastructure, or globally collaborative product teams. Wherever my career takes me after Florida, the lessons from Brazil will travel with me: stay curious, build with humility, and never forget the people on the other side of the screen.',
+        'On campus at UF, my next step is paying forward the encouragement that got me on the plane in the first place. Many Computer Science and engineering students assume study abroad does not fit cleanly into a rigorous technical schedule. By sharing my ePortfolio and mentoring younger students exploring ISP, I hope to make global engagement feel within reach for more Gators.',
+        'As I work toward graduating in May 2028, I am looking toward roles in software engineering and human-centered AI where technical rigor supports real human outcomes, especially in civic technology and accessible digital infrastructure. Wherever my career takes me after Florida, the lessons from Brazil will travel with me: build with humility, and never forget the people on the other side of the screen.',
       ],
     },
   ] as AftermathSection[],

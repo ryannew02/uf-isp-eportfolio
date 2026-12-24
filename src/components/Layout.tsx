@@ -11,10 +11,10 @@ interface LayoutProps {
 
 const PAGE_TITLES: Record<string, string> = {
   '/': 'Ryan Juergens | UF International Scholars Program ePortfolio',
-  '/about': 'About Me — Ryan Juergens | UF ISP ePortfolio',
-  '/experiences': 'Global Experiences & OndaClara — Ryan Juergens | UF ISP ePortfolio',
-  '/skills': 'Skills Learned — Ryan Juergens | UF ISP ePortfolio',
-  '/aftermath': 'The Aftermath: Now What? — Ryan Juergens | UF ISP ePortfolio',
+  '/about': 'About Me | Ryan Juergens · UF ISP ePortfolio',
+  '/experiences': 'Global Experiences & OndaClara | Ryan Juergens · UF ISP ePortfolio',
+  '/skills': 'Skills Learned | Ryan Juergens · UF ISP ePortfolio',
+  '/aftermath': 'The Aftermath: Now What? | Ryan Juergens · UF ISP ePortfolio',
 };
 
 export function Layout({ children }: LayoutProps) {
@@ -80,7 +80,7 @@ export function Layout({ children }: LayoutProps) {
           <Link
             to="/"
             className="brand-lockup"
-            aria-label={`${SITE_META.scholarName} — ${SITE_META.programLabel}`}
+            aria-label={`${SITE_META.scholarName}, ${SITE_META.programLabel}`}
           >
             <span className="brand-program">{SITE_META.programLabel}</span>
             <span className="brand-name">{SITE_META.scholarName}</span>
@@ -175,7 +175,7 @@ export function Layout({ children }: LayoutProps) {
           <span className="eyebrow eyebrow-light">Stay in Touch</span>
           <h2 className="footer-callout">Connect with me!</h2>
           <p className="footer-sub">
-            Always glad to connect with ISP reviewers, fellow Gators exploring study abroad, faculty mentors, and engineering teams.
+            Always glad to connect with fellow Gators exploring study abroad or anyone interested in my engineering work.
           </p>
           <SocialLinks variant="pills" tone="dark" />
 

@@ -54,8 +54,8 @@ export function AboutPage() {
                   <h2 className="resume-folio-title">Curriculum Vitae &amp; Resume</h2>
                   <p className="resume-folio-note">
                     {resumeExists
-                      ? 'Academic coursework, software engineering projects, and global engagement.'
-                      : 'Updated PDF edition coming soon—happy to share directly upon request.'}
+                      ? 'Academic coursework and software engineering experience.'
+                      : 'Updated PDF edition coming soon. Happy to share directly upon request.'}
                   </p>
                 </div>
 
@@ -197,7 +197,7 @@ export function AboutPage() {
                   type="button"
                   className={`gallery-tile ${isWide ? 'gallery-tile-wide' : 'gallery-tile-tall'}`}
                   onClick={() => setLightboxIndex(index)}
-                  aria-label={`Open full-screen view: ${item.figure} — ${item.location}`}
+                  aria-label={`Open full-screen view: ${item.figure}, ${item.location}`}
                   data-reveal={index % 2 === 1 ? 'delay-1' : ''}
                 >
                   <div className="gallery-tile-frame">

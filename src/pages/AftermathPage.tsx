@@ -64,7 +64,7 @@ export function AftermathPage() {
 
             <footer className="essay-signature" data-reveal="">
               <div>
-                <div className="signature-name">— {SITE_META.scholarName}</div>
+                <div className="signature-name">{SITE_META.scholarName}</div>
                 <div className="mono-label" style={{ marginTop: 4 }}>
                   {SITE_META.university} · {SITE_META.programLabel}
                 </div>
